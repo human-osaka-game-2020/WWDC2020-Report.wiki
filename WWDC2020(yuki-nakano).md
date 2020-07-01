@@ -10,6 +10,7 @@
 ---
 
 ## iOS14
+![2020-07-01 (18)](https://user-images.githubusercontent.com/66341045/86193780-cb0fa280-bb87-11ea-9a7a-02d02dafa8da.png)
 * AppLibrary  
 　アプリケのカテゴリ別に自動整理
 * ウィジェットの対応  
@@ -52,6 +53,7 @@
 　ApplePayで支払い
 
 ## iPadOS14
+![2020-07-01 (22)](https://user-images.githubusercontent.com/66341045/86193762-bdf2b380-bb87-11ea-9844-ae9add5bff91.png)
 * サイドバーの追加  
 　フォト：写真の整理が容易に  
 　メモ：フォルダーへのアクセスを容易に  
@@ -71,6 +73,7 @@
 * proは5.1ch、7.1chに対応
 
 ## watchOS7
+![2020-07-01 (29)](https://user-images.githubusercontent.com/66341045/86193676-884dca80-bb87-11ea-8118-c4aaa2d6c42d.png)
 * FaceSharing  
 　AppStoreなどで文字盤のデザインのの共有が可能に  
 * マップ  
