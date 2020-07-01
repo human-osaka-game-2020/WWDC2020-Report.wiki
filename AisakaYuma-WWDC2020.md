@@ -58,6 +58,9 @@ Siriはとても便利ですが、呼びかける度に、黒バックの全画�
 
 ![記録](https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg)
 
+#
+
+
 
 # 所感
 
