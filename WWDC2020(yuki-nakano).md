@@ -3,7 +3,7 @@
 * [iOS14](#iOS14)
 * [iPadOS14](#iPadOS14)
 * [AirPods](#AirPods)
-* [wathchOS7](#wathchOS7)
+* [watchOS7](#watchOS7)
 * [プライバシー](#プライバシー)
 * [tvOS14](#tvOS14)
 
@@ -70,8 +70,8 @@
 * 複数端末の自動切り替え
 * proは5.1ch、7.1chに対応
 
-## wathchOS7
-* FaceSahring  
+## watchOS7
+* FaceSharing  
 　AppStoreなどで文字盤のデザインのの共有が可能に  
 * マップ  
 　iOS同様サイクリングの対応  
