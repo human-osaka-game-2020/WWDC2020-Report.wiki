@@ -65,11 +65,11 @@ Siriはとても便利ですが、呼びかける度に、黒バックの全画�
 
 ![記録](https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg)
 
-# AppleがArmベースのSoCをMacが採用
+# AppleがArmベースの*SoCをMacが採用
 SoCとは？
 機器やシステムに必要なすべての機能を一つの半導体チップに集積したもの(system on a chip)
 
-現在のMacは、Intelのx86/x64系命令セットCPUだが、AppleのチップではArm系命令セットのCPUとなる。
+現在のMacは、Intelの*x86/x64系命令セットCPUだが、AppleのチップではArm系命令セットのCPUとなる。
 ### *x86/x64系命令セットとは？  
 AMDが発表したAMD64命令セットとInterが採用したInter64命令セットなどの各社のAMD64互換命令セットの総称。  
 ### *命令セットとは?  
