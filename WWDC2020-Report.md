@@ -22,7 +22,7 @@
 #### ・[App Library](#App_Library)
 #### ・[ウィジェット](#ウィジェットの機能刷新)
 #### ・[PictureInPicture](#ピクチャインピクチャ)
-#### ・[siri](#Siri)
+#### ・[Siriの改善](#Siri)
 
 ### App_Library 
 増えすぎてしまったアプリケーションを整理し、見やすくするために、**App Library**が追加されます。
