@@ -6,7 +6,7 @@
 * [watchOS7](#watchOS7)
 * [プライバシー](#プライバシー)
 * [tvOS14](#tvOS14)
-
+* [macOS](#macOS)
 ---
 
 ## iOS14
@@ -115,6 +115,7 @@
 * AppleTV+  
 　オリジナル作品の視聴  
 
+## macOS  
 ---
 
 ## 感想
