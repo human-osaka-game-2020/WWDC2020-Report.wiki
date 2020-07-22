@@ -35,7 +35,8 @@ iPhoneは前からあったものだが、データの量によってウィジ�
 <imp src="https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg">
 
 # 次期macOS 
+macの次期OSはApple siliconに変わる。
+intel製のプロッセサーを搭載したmacを発売するが、約2年をかけてapple siliconにを搭載したmacに移行する。
 
-# Arm版Macを正式発表
 
 ### 所感
