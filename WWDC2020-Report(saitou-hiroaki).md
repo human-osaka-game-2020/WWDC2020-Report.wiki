@@ -7,7 +7,6 @@ WWDCは、Appleが技術者・開発者を対象に最新技術を説明する�
 ## WWDCで発表された気になったところ
 * iOS 14     
 * 次期macOS  
-* Arm版Macを正式発表  
 
 # iOS 14について  
 今まで最新のiOSは13.5.1ですが今年のWWDCでiOS 14にバージョン上がると発表しました。
@@ -35,14 +34,35 @@ iPhoneは前からあったものだが、データの量によってウィジ�
 <imp src="https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg">
 
 # 次期macOS 
-macの次期OSはApple siliconに変わる。
-intel製のプロッセサーを搭載したmacを発売するが、約2年をかけてapple siliconにを搭載したmacに移行する。
+WWDCで次期macOSはintelからBig Surになると正式発表せらた。  
+新OSは新しい機能が追加された。
+* UIの大幅変更
+* コントロールセンター搭載
+* メッセージアプリの改良  
+##### など
 
+## UIの大幅変更 
+![App Library](https://corriente.top/wp-content/uploads/2020/06/macos-big-sur-2.jpg)  
+ホームで表示されるアイコンのデザインはiOS・iPadOSと同じデザインで通知センターやウィジェット、メニューバーやツールバーなどもデザインが大幅変更されている。
+![App Library](https://corriente.top/wp-content/uploads/2020/06/macos-big-sur-5.jpg)  
+UIはiPadに近く、デバイスの行き来で違和感なくできる  
+
+## コントロールセンター搭載
+![App Library](https://corriente.top/wp-content/uploads/2020/06/macos-big-sur-3.jpg)  
+iOS・iPadOSのコントロールセンターが利用可能になり、同期機能が搭載されたことで簡単にMacを操作できる  
+
+## メッセージアプリの改良  
+![App Library](https://corriente.top/wp-content/uploads/2020/06/macos-big-sur-6.jpg)  
+iOS・iPadOSと同様に変更ができる。  
+会話をピンで固定できるようになり、グループメッセージの際はメンションのみ通知づることも可能、他にもミー文字のカスタマイズも多様にできる。
+>[ミー文字](https://www.weblio.jp/content/)とは、カスタマイズ可能な3DCGアニメーションの絵文字のこと
 
 ### 所感  
-
+今回のレポート制作でWWDCのことを初めて知りました。自分が開発者になるとこの会議は、興味を持っていかないといけないと思います。自分が作りたいものは違いますが、開発する環境においてこのWWDCの発表は大きく開発環境が変えると思いました。例えば、macOSはIntel製のOSから自社のOSに移行するとなると今まで使っていた開発ソフトがもしも使えなくなると仕事ができなくなるかもしれない。こんな可能性もあると思います。それと変わって、性能向上など良いことがあればますます開発速度が向上すると思います。
 
 ### 引用サイト  
-[]()  
-[]()  
-[]()
+iOS14の参考サイト [https://appllio.com/wwdc-2020-ios-14-release](https://appllio.com/wwdc-2020-ios-14-release)  
+
+macOSの参考サイト[https://corriente.top/macos11-bigsur-new-features/](https://corriente.top/macos11-bigsur-new-features/)  
+
+ミー文字の参照サイト[https://www.weblio.jp/content](https://www.weblio.jp/content/)
