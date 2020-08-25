@@ -133,4 +133,5 @@ macOSが年々進化してWindowsを超える日もそう遠くないのでは�
 ---
 
 [参考サイト](https://www.itmedia.co.jp/news/articles/2006/23/news063.html)
+
 著・三好
