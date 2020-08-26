@@ -34,7 +34,7 @@ iPhoneは前からあったものだが、データの量によってウィジ�
 <imp src="https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg">
 
 # 次期macOS 
-WWDCで次期macOSは[Catalina](#Catalinaとは)からBig Surになると正式発表せらた。  
+WWDCで次期macOSはCatalinaからBig Surになると正式発表せらた。  
 新OSは新しい機能が追加された。
 * UIの大幅変更
 * コントロールセンター搭載
