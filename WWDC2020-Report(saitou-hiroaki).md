@@ -34,7 +34,7 @@ iPhoneは前からあったものだが、データの量によってウィジ�
 <imp src="https://assets.media-platform.com/lifehacker/dist/images/2020/06/24/200624_iOS14_10-w1280.jpg">
 
 # 次期macOS 
-WWDCで次期macOSはintelからBig Surになると正式発表せらた。  
+WWDCで次期macOSは[Catalina](#Catalinaとは)からBig Surになると正式発表せらた。  
 新OSは新しい機能が追加された。
 * UIの大幅変更
 * コントロールセンター搭載
@@ -55,7 +55,8 @@ iOS・iPadOSのコントロールセンターが利用可能になり、同期�
 ![App Library](https://corriente.top/wp-content/uploads/2020/06/macos-big-sur-6.jpg)  
 iOS・iPadOSと同様に変更ができる。  
 会話をピンで固定できるようになり、グループメッセージの際はメンションのみ通知づることも可能、他にもミー文字のカスタマイズも多様にできる。
->[ミー文字](https://www.weblio.jp/content/)とは、カスタマイズ可能な3DCGアニメーションの絵文字のこと
+>[ミー文字](https://www.weblio.jp/content/)とは、カスタマイズ可能な3DCGアニメーションの絵文字のこと  
+>Catalinaとは、Big Surの一つ前のバージョンの名前  
 
 ### 所感  
 今回のレポート制作でWWDCのことを初めて知りました。自分が開発者になるとこの会議は、興味を持っていかないといけないと思います。自分が作りたいものは違いますが、開発する環境においてこのWWDCの発表は大きく開発環境が変えると思いました。例えば、macOSはIntel製のOSから自社のOSに移行するとなると今まで使っていた開発ソフトがもしも使えなくなると仕事ができなくなるかもしれない。こんな可能性もあると思います。それと変わって、性能向上など良いことがあればますます開発速度が向上すると思います。
