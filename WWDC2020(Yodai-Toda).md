@@ -2,6 +2,7 @@
 ## 目次
 - [WWDCとは？](#WWDCとは？)
 - [MacのARMベースへの移行](#MacのARMベースへの移行)
+- [CPUをApple_Siliconに変更する理由](#CPUをApple_Siliconに変更する理由)
 - [カスタマイズ性が高まる「iOS_14」](#カスタマイズ性が高まる「iOS_14」)
 - [macOSと「Safari」の改良](#macOSと「Safari」の改良)
 
@@ -13,7 +14,7 @@ ARMベースとなるチップは「Apple Silicon」と呼ばれ、Apple製コ�
 2006年の[PowerPC](#PowerPC)からintelチップへの移行と同様に、途中でいくつかの課題が生じる可能性もあります。<br><br>
 Appleによると、開発者は統合開発環境「**[Xcode](#Xcode)**」の新バージョンでARMベースのMac上で実行できるアプリの開発に必要なすべての環境を利用できるようになると説明しています。Xcodeは、intelの「x86」チップで動作するMacとApple Siliconを搭載したMacの両方で動作するアプリをサポートし続けるという。<br>
 ARMベースとなる[Apple Silicon](#Apple_Silicon)は一般的な消費者には十二分に適したプロセッサーになるというが、プロのクリエイター層のニーズに応えられるかは未知数と言っていいです。Apple Siliconへの移行は今年後半にリリースされる新しいMacから始まり、全体の移行には2年かかるとAppleは説明しています。
-## CPUをApple Siliconに変更する理由
+## CPUをApple_Siliconに変更する理由
 Apple Siliconの詳しい内容は[ここ](#Apple_Silicon)。<br>
 CPUを変更する主な理由としては「**性能を強化するため**」といっても、x86系のCPUが速度面で苦戦していたわけではありません。インテルのCPUは、PC向けとしては十分に強力です。<br>
 ですが、消費電力を下げつつ性能を維持する、という面では、ARM系のほうに優位な部分があります。<br>
