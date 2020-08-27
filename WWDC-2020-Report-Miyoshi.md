@@ -17,13 +17,13 @@
 1. [macOS BigSur](#macOS)<br>
 
 -Apple Silicon-
-1. [Apple Silicon](AppleSilicon)
-1. [ArmとIntelについて](ArmIntel)
-1. [x86とx64について](x86x64)
+1. [Apple Silicon](#AppleSilicon)
+1. [ArmとIntelについて](#ArmIntel)
+1. [x86とx64について](#x86x64)
 
 -その他-
-1. [AirPods](AirPods)
-1. [所感](syokan)
+1. [AirPods](#AirPods)
+1. [所感](#syokan)
 
 
 ---
