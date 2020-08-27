@@ -16,9 +16,13 @@
 1. [tvOS 14とhomekit](#tvOS)<br>
 1. [macOS BigSur](#macOS)<br>
 
+-Apple Silicon-
+1. [Apple Silicon](AppleSilicon)
+1. [ArmとIntelについて](ArmIntel)
+1. [x86とx64について](x86x64)
+
 -その他-
 1. [AirPods](AirPods)
-1. [Apple Silicon](AppleSilicon)
 1. [所感](syokan)
 
 
@@ -125,17 +129,6 @@ WWDCで特に注目を集めるのは、初日に開催される基調講演。<
 
 ---
 
-<a id="AirPods"></a>
-### AirPodsの新機能
-* Bluetooth接続するデバイスの自動切り替え機能
-  * 例を挙げるとiPhoneで音楽を聴いている時にMacBookで動画を再生すると接続先が自動でMacBookに切り替わる
-* Spatial Audio機能
-  * AirPods Proのみで提供される3Dサラウンドのようなもの
->SpatialAudioのイメージ<br>
-![SpatialAudioのイメージ](https://image.itmedia.co.jp/news/articles/2006/23/koya_spatial.png)
-
----
-
 <a id="AppleSilicon"></a>
 ## **Apple Siliconへの移行**
 
@@ -151,16 +144,88 @@ Apple Silicon搭載モデルは2020年末から出荷を開始し今後２年か
 Apple Siliconの開発はiPadを含めワットあたりの性能向上を目標にしてきた。<br>
 10年以上の開発の結果、iPhoneの性能は初代に比べて100倍、iPadのグラフィックス性能は1000倍になった。
 
+<a id="ArmIntel"></a>
+## **ArmとIntelとはなにか**
+
+**Intelとは**
+
+Intel社はアメリカの半導体メーカーで主にCPUを作っている。<br>
+Intel製のCPUの販売台数シェア率は2019年3月時点で業界トップである。<br>
+しかし、ライバル社のAMDが新技術を載せたRyzen3を発売したことからIntelのシェア率は徐々に下がっている。<br>
+<img src="https://d1nzh4uot4722i.cloudfront.net/files/rcms_conv_webp/files/user/201904011920_1_1554114027.webp?v=1576475867" width="500"><br>
+Intel製のCPUは同社で開発しているIntel製の命令セットを採用している。<br>
+
+**Armとは**
+
+<img src="http://p.e-words.jp/img/ARM_Logo.png" width="300"><br>
+ArmとはイギリスのArmホールディングスの作るCPUを動作させるための命令セットでありCPU自体の製造・販売はしていない。<br>
+Armの特徴は命令の数の少なさ、消費電力の低さ、比較的シンプルな構造である。<br>
+メーカーが異なっても命令セットを共有しているため、ソフトウェアの互換性を確保することも比較的容易に行える。<br>
+そのため産業機器や家電製品の一部として組み込まれるコンピューターシステムの心臓部として人気が高い。<br>
+CPU市場のうちパソコン向けだとIntel社のCPUと各社の互換製品が主流だが、スマートフォンやタブレット端末向けだと市場の大半をArm系製品が占めている。<br>
+また、Intel系製品が強かったサーバー市場でもサーバー向けに特化したArm系CPUが開発され、電力効率を重視するデータセンター事業者などに高く評価されている。<br>
+
+---
+
+<a id="x86x64"></a>
+
+## **x86 x64とはなにか**
+
+**x86 x64はパソコンのビット数を表している**
+
+<img src="https://news.mynavi.jp/article/20200416-1018112/images/001.jpg" width="500"><br>
+パソコンのビット数とはCPUが扱うことのできる情報量を示し、x86は32ビット、x64は64ビットを指す。<br>
+1ビットなら0と1の2つ、2ビットなら00,01,10,11の4つというように1ビット増えると情報量は2倍になる。<br>
+そのため64ビットは32ビットを単純に2倍したものではなく、それぞれの情報量は2の32乗(約43億)と2の64乗(約1845京)となる。<br>
+
+**x86の誕生**
+
+32ビットがx32ではなくx86と呼ばれているのはIntelのマイクロプロセッサ(MPU)の型番が由来となっている。<br>
+1978年にIntelが開発したMPUの型番が`8086`であり、1989年に発売さえた`80486`まで`〇〇86`という型番が使用されていた。<br>
+これらの製品に使われている命令セットの名称がx86であり、製品シリーズの名称でもある。<br>
+
+**x64の誕生**
+
+x86命令セットは16ビットから始まり、32ビット拡張版を経て64ビットに拡張された。<br>
+64ビット版x86は、x86の互換製品を製造していたAMDが2000年に`x86-x64`の名前で発表され、2003年に`AMD64`の名前で実装された。<br>
+続いてIntelが実装した命令セットに`Intel64`があり、これらAMD64互換の命令セットを総じてx64と呼ぶ。<br>
+
+---
+
+<a id="AirPods"></a>
+### AirPodsの新機能
+* Bluetooth接続するデバイスの自動切り替え機能
+  * 例を挙げるとiPhoneで音楽を聴いている時にMacBookで動画を再生すると接続先が自動でMacBookに切り替わる
+* Spatial Audio機能
+  * AirPods Proのみで提供される3Dサラウンドのようなもの
+>SpatialAudioのイメージ<br>
+![SpatialAudioのイメージ](https://image.itmedia.co.jp/news/articles/2006/23/koya_spatial.png)
+
 ---
 
 <a id="syokan"></a>
 ## **所感**
+
 iOS、iPadOSはAndroidの便利な機能を中心に日常生活を便利にする機能が足されていて、現在Androidを使っているがiPhoneに乗り換えるのもアリだなと思った。<br>
 macOSが年々進化してWindowsを超える日もそう遠くないのではないか。<br>
 現在Apple製品は一切使ってないがデバイスを購入する際の選択肢には入るのでこういった情報は今後も仕入れていきたい。
 
+**自分のPC、スマホに載っているCPU**
+
+現在使用しているPCは2つ(デスクトップとラップトップ)では両方ともIntel製のCPUが載っている。<br>
+パソコンのCPUを確認する方法はいくつかあるが`設定 → システム → バージョン情報`を確認するのが一番早いと思われる。<br>
+<img src="https://pc-etcetera.com/wp-content/uploads/2018/05/f73df8b1b53d6e35bfb9585a2ae9a22c.png" width="500">
+
+デスクトップには`Intel Corei7-9700KF`　ラップトップには`Intel Corei7-9750H`が搭載されていた。<br>
+
+スマートフォンはAndroidでSHARPの`AQUOS Sense2(SH-M08)`を使用している。
+CPUは[ホームページ](https://jp.sharp/products/shm08/spec.html)を確認したところQualcommの`Snapdragon 450`が搭載されていた。<br>
+
 ---
 
-[参考サイト](https://www.itmedia.co.jp/news/articles/2006/23/news063.html)
+[参考サイト](https://www.itmedia.co.jp/news/articles/2006/23/news063.html)<br>
+[ARM参考](http://e-words.jp/w/ARM.html)<br>
+[Intel参考](https://www.bcnretail.com/market/detail/20190401_112332.html)<br>
+[x86,x64参考](https://news.mynavi.jp/article/20200416-1018112/#ID1)<br>
 
 著・三好
