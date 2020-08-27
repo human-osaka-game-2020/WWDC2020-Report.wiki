@@ -23,7 +23,7 @@
 
 -その他-
 1. [AirPods](#AirPods)
-1. [所感](#syokan)
+1. [所感と使用中のCPU](#syokan)
 
 
 ---
