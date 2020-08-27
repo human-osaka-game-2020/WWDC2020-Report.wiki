@@ -18,6 +18,7 @@
 
 -Apple Silicon-
 1. [Apple Silicon](#AppleSilicon)
+1. [Apple Siliconの登場によるmac/mac bookへの変化](#AppleSiliconMAC)
 1. [ArmとIntelについて](#ArmIntel)
 1. [x86とx64について](#x86x64)
 
@@ -143,6 +144,30 @@ Apple Silicon搭載モデルは2020年末から出荷を開始し今後２年か
 
 Apple Siliconの開発はiPadを含めワットあたりの性能向上を目標にしてきた。<br>
 10年以上の開発の結果、iPhoneの性能は初代に比べて100倍、iPadのグラフィックス性能は1000倍になった。
+
+<a id="AppleSiliconMAC"></a>
+
+### **Apple Siliconの登場によるmac/mac bookへの変化**
+
+**パフォーマンスと省電力の両立**<br>
+現在のMacBook AirやMacBook Proは6時間ほど電池が持つが、Apple Siliconに移行することでパフォーマンスを落とすことなく、さらに電力の消費を抑えることができる。<br>
+
+**Apple Siliconは快適に動作するのか**<br>
+WWDC2020で動作させたmac miniにはA12Z BionicというArmCPUが使われており、性能は最近発売されたばかりのMacBook Proに搭載されたモバイル用Intel i5 第10世代とほぼ同等のスコアを出している。<br>
+<img src="https://www.sin-space.com/wp-content/uploads/2020/06/XT4F92391-1024x683.jpg" width="500"> <br>
+他にもMicrosoft OfficeのWord,Excel,PowerPoint、AdobeのPhotoShop、Final Cut Pro Xが快適に動作する様子が公開された。
+
+**IntelをエミュレートするRosetta 2**<br>
+Apple Siliconに対応していないIntelベースのアプリはRosetta 2によってエミュレートされるので問題なく動作する。<br>
+基本講演では3Dゲームや3DモデルをRosetta 2で動作させたが快適に扱っていた。
+
+**iPhone, iPadのアプリが使える**<br>
+Apple SiliconはiPhone, iPadのプロセッサをベースとしているためiOSアプリをMacで起動で## きる
+
+
+**Apple Silicon採用のMacシリーズでもThunderboltは利用可能** <br>
+AppleとIntelが共同開発したデータ転送技術の`Thunderbolt`はApple Siliconに移行することで廃止の可能性も示唆されていた。
+
 
 <a id="ArmIntel"></a>
 ## **ArmとIntelとはなにか**
