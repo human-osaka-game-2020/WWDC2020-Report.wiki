@@ -9,6 +9,7 @@
 * [MacOS　BigSur](#MacOS　BigSur)
 * [AppleSilicon開発に至るまで](#AppleSilicon開発に至るまで)
 * [AppleSilicon](#AppleSilicon)
+* [CPU](#CPU)
 ---
 
 ## iOS14
@@ -177,14 +178,53 @@ Apple独自技術とソフトウェアの統合により技術革新を起こす
 ![2020-07-05 (3)](https://user-images.githubusercontent.com/66341045/86536045-93a24c80-bf1f-11ea-93dd-994c86dc28f7.png)
 * ARMベースのApple設計のプロセッサに移行　⇒　二年で移行を完了  
 * 高性能マシーンを動かすには高性能なチップを作るのではなく大量に搭載するのではないか？
+* ARM設計のCPUの省電力による稼働時間の増加
+* Apple独自のCPUによりiOSアプリをMacOS上で利用
+
+## CPU
+CPUとは  
+HDDやメモリー、周辺機器から送られてきたプログラムを順番に実行、演算を行う、
+コンピューターの頭脳となる部分です。
+
+このCPUにはコアと呼ばれる制御と演算するための核となる部分があり、
+このコアが複数あると同時並行で演算ができるので性能が上がっていきます。  
+PCにつまれているCPUのコアの数はタスクマネージャーのパフォーマンスから確認できます。
+
+Intel社製とAMD社製のCPUが世界シェアのほとんどを占めていて、
+Intel社のCPUはCore iシリーズ、AMD社はRyzenシリーズが主流となっています。
+
+Intel社やAMD社と違い製造はしておらず開発、IPライセンスの販売をしているのがARM社です。  
+ARM社のCPUの特徴は小型かつ高性能なのでスマホやゲーム機、カーナビなど様々なデバイスに搭載されています。  
+また、スマホに搭載されている全てのCPUはARM社が設計し、それぞれの会社が機能を追加し製造したものです。  
+
+||x86|x64|
+| :---: | :---: | :---: |
+|bit数|32bit|63bit|
+|情報量|2^32(約43億)|2^64(約1845京)|
+
+
+* WindowsOS  
+32bitアプリケーションを64bitOSで使った場合
+WOW64というシステムによって模擬的に動かすことができるが、
+64bitアプリケーションを32bitOSで使った場合は動作しない。
+* MacOS  
+Catalina(2018年10月)以降のバージョンのOSでは32ビットアプリケーションは動作しない。
+* android  
+2021年8月1日以降64bit版アプリケーション以外のサポート終了
+* ios  
+ios11で32bitアプリケーションのサポート終了
+
 ---
 
 ## 感想
 今回は使ったことのないApple製品の調査ということで既存の機能も何も知らない状態での調査だったので新鮮な気持ちで調べることができました。これからは使う機会が出てくると思うので、使いこなせるようにしたいと思います。
-AppleSiliconは情報量が少なくこれから発表されるんだと思います。
+Intel社製からARM設計のCPUになることによって最初はユーザーにとって不安が付きまとうと思うが、高性能でありながら安価になればいいなと思いました。また、Intel社製のCPUが搭載されたmacのサポート期間も気になりました。
 
 
 ---
 《参考サイト》  
-[携帯総合研究所](https://mobilelaby.com/blog-entry-wwdc-2020-matome.html)  
-[GetNaviweb](https://getnavi.jp/digital/506350/)
+[携帯総合研究所](https://mobilelaby.com/blog-entry-wwdc-2020-matome.html)   
+[GetNaviweb](https://getnavi.jp/digital/506350/)  
+* CPU  
+[monolog](https://mo-no-log.com/arm/)  
+[エンジニアの入り口](https://eng-entrance.com/32bit-64bit#32bit64bit)
