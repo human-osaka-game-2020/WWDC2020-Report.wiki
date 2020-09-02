@@ -1,5 +1,9 @@
 # WWDCレポート
 
+このレポートはWWDC2020で発表された内容を羅列し、  
+その中の将来的に一番かかわりのありそうなAppleSiliconについて追及しました。  
+
+---
 * [iOS14](#iOS14)
 * [iPadOS14](#iPadOS14)
 * [AirPods](#AirPods)
