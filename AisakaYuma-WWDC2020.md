@@ -16,6 +16,7 @@
 >
 > [AppleがArmベースのSoCをMacが採用](#AppleがArmベースのSoCをMacが採用)
 >
+>[Apple Silicon Mac](#Apple Silicon Mac)
 >
 >[所感](#所感)
 
@@ -75,6 +76,7 @@ AMDが発表したAMD64命令セットとInterが採用したInter64命令セッ
 ### *命令セットとは?  
 コンピュータのハードウェアに対して命令を伝えるための言葉  
 
+#Apple Silicon Mac
 
 
 # 所感
