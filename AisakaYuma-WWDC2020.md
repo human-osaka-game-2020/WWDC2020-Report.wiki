@@ -16,7 +16,9 @@
 >
 > [AppleがArmベースのSoCをMacが採用](#AppleがArmベースのSoCをMacが採用)
 >
->[Apple Silicon Mac](#Apple Silicon Mac)
+>[Apple Silicon Macの与える影響](#Apple-Silicon-Macの与える影響)
+>
+>[CPUの歴史](#CPUの歴史)
 >
 >[所感](#所感)
 
@@ -76,16 +78,54 @@ AMDが発表したAMD64命令セットとInterが採用したInter64命令セッ
 ### *命令セットとは?  
 コンピュータのハードウェアに対して命令を伝えるための言葉  
 
-# Apple Silicon Mac  
+# Apple Silicon Macの与える影響
+Apple Siliconとは？  
+Apple SiliconはもともとはIntelのCPUが入っていたところにアップル製のApple Siliconと呼ばれる  
+CPUにスイッチしました。  
+CPUの選択、設計、コスト、納期など、あらゆる面に関して、アップルがコントロールできるようになる。  
+すべてが自分の責任になるものの、そこから生まれるメリットは絶大です。ですが、ユーザーなどの使用者からしてみれば  
+CPUが変更になることでの仕様変更はよっぽどのメリットがない限り面倒なことだろう。  
+ユーザーのメリットとしては、高性能化（速度の向上、グラフィック性能）や低電力化、セキュリティ向上などがあげられる。  
+メリットと、デメリットを天秤にかけたときどちらが勝るかは自分としては未知数で計り知れない。  
+
+# CPUの歴史  
+初めにCPUとは?  
+パソコンには必ず搭載されているもので、CPUの性能がパソコンの性能に直接関わってるといっても過言ではない。  
+CPUはパソコンの制御や演算を行っているパーツです。要するにパソコンの頭脳です。  
+CPUの製造メーカーは、IntelとAMDが主流です。世界のシェアのほとんどを2社が占めています。  
+Windows・Macを問わず世界中のパソコンにどちらかのCPUが搭載されています。  
+もともとCPUの製造メーカーはIntelが1強で、AMDはIntelの*セカンドソースでした。
+**セカンドソースとは?** 他社が供給しているものと同じ仕様の製品。  
+逆に自社が市場に供給しているものをオリジナル製品という。  
+そして、そのセカンドソースだったAMDが独自のCPUを開発して、以降状況がかわりました。  
+1985年にセカンドソース契約を解消し、ここからAMDとIntelのCPU市場をめぐる戦いが始まりました。  
+CPUはとても進歩が速く、わずか50年足らずの間にとても多くのCPUが発売されては消えて行っています。  
+高速化だけでなく、省エネや発熱量を減らすことなどさまざまな要因でCPUは進化し続けています。
+**Intelとは？**Intelはいってる？のCMでおなじみのIntelです。主にPC用CPUメイカーとして有名であり。  
+半導体、およびCPUのシェアで世界第1位である。
+
+**AMDとは？**というアメリカ合衆国カリフォルニアに本社を置いている半導体製造会社のことです。  
+なお、AMDの製造しているCPUは世界トップのIntel（インテル）に次ぐシェア数を誇っている。
 
 
 # 所感
 
 今回はWWDCの調べた中でもios14に関して着目して調べました。自分は親からスマホを買い与えられたのが小学校の５年の時だったのですか、最初からアンドロイドでiosを一度も手にしたことがなかったので調べていく中で大前提に使っている人なら知っているようなことも新鮮に感じました。強く感じたことは「自分がすでに使ってる機能が今追加されたのか」というのがありました。自分としてはもう追加されているものだと思っていました。　　
 アンドロイドをもう長く使い続けているので正直iosを使うことはないだろうと思っていましたが、今回の調べでアンドロイドに近づいた部分やさらに進んでいる部分などいろいろ知ることができ、今までの何も知らずにただios(iPhone)というだけで嫌だったころとは少しは変われた気がします。  
+CPU関連のことに関しては、セカンドソースの説明を読む限り公認コピー商品を製造している感じなのかなと思った。  
+Apple Siliconは、Interlから自社製のものに変えるのは、やはりユーザーのためというよりは、更にアップル独自のものにしようとしている感を感じた。  
+アップルの独自性やブランド力はけた違いのものがあると調べている中で感じた。
 
+参考サイト
 
+[WWDC2020_1](https://jp.techcrunch.com/2020/07/11/the-real-reason-why-apple-is-putting-apple-slicon-on-the-mac/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAFHYUkOu-lrGwfA9VezZx9U_Tf_ggd3UeEgl_cxItt6D_gMaQdj2op-zgPHDtvOmefWaIFb8vaBrSwPVuR54M_08YZxC4L17Ss4PMKxrn6ADIgpr8IwnLtdoG04Enp-eq718-EM0rMwv7nSLwzmNHksX9oJQ0z7LbrPnafZtUi7-)
 
+[Markdown](https://qiita.com/Qiita/items/c686397e4a0f4f11683d)
 
+[CPUの歴史](https://digitaldiy.jp/article/firstdiy/5063/#CPU)
 
+[セカンドソースとは](https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89%E3%82%BD%E3%83%BC%E3%82%B9)
 
+[AMDとは](https://www.dospara.co.jp/5info/cts_str_parts_amd)
+
+[Intelとは](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AB)
